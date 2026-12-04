@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#FAF3E3">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikon/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="ikon/ikon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Lentera">
 <script>try{var t=localStorage.getItem('kantorai.tema');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
 <title>Lentera</title>
 <meta name="apple-mobile-web-app-title" content="Lentera">
@@ -1217,5 +1222,6 @@
   setInterval(function () { if (!document.hidden && ambil('url')) muat(true); }, 20000);
 })();
 </script>
+<script>if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(function(){});</script>
 </body>
 </html>

@@ -1,0 +1,16 @@
+{
+  "name": "Lentera — Kantor AI RAJAR",
+  "short_name": "Lentera",
+  "description": "Dashboard kantor AI channel RAJAR",
+  "start_url": "./lentera.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF3E3",
+  "theme_color": "#FAF3E3",
+  "icons": [
+    { "src": "ikon/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikon/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikon/ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
