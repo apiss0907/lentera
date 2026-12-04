@@ -1,0 +1,16 @@
+# Rahasia — JANGAN pernah di-commit
+config_lokal.json
+kunci*
+*.key
+.env
+
+# Hasil & cache (besar / bisa dibuat ulang)
+hasil/
+sfx/
+animasi/node_modules/
+animasi/out/
+_src_tmp*.tgz
+_repo_tmp.tgz
+lentera.backup*.html
+__pycache__/
+*.log

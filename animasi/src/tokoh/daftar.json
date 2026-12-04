@@ -1,0 +1,34 @@
+{
+  "raka": {
+    "nama": "Raka",
+    "keterangan": "remaja 15 tahun berekor naga kecil, hoodie oranye, rambut navy berduri, plester di pipi; tokoh utama/narator"
+  },
+  "raka_tudung": {
+    "nama": "Raka (tudung)",
+    "keterangan": "Raka dengan tudung hoodie dipakai (misterius/serius)"
+  },
+  "pijar": {
+    "nama": "Pijar",
+    "keterangan": "roh lentera oranye seukuran drone, mata bintang, syal bergaris, melayang menemani Raka; asisten pintar yang suka menjelaskan fakta"
+  },
+  "sekar": {
+    "nama": "Sekar",
+    "keterangan": "teman sekelas, cepol dua berpita, kacamata bulat, kardigan mint, bawa buku sketsa; cerewet, cepat panik"
+  },
+  "bimo": {
+    "nama": "Bimo",
+    "keterangan": "sahabat Raka, gempal, topi terbalik merah, kaus garis merah, gigi renggang; selalu lapar, tertawa paling keras"
+  },
+  "ratna": {
+    "nama": "Bu Ratna",
+    "keterangan": "wali kelas, hijab merah muda, kacamata setengah bingkai, bawa buku; tenang dan susah dibohongi"
+  },
+  "darto": {
+    "nama": "Pak Darto",
+    "keterangan": "penjual cilok depan sekolah, peci hitam, kumis tebal, rompi cokelat, handuk di bahu; ramah, hafal nama murid"
+  },
+  "oyen": {
+    "nama": "Oyen",
+    "keterangan": "kucing kampung oren belang, kalung merah berlonceng, mata hijau; merasa penguasa gang"
+  }
+}

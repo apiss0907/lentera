@@ -1,0 +1,36 @@
+{
+  "_catatan": "Aset bawaan template. Aset buatan Claude Code ada di src/aset/, model .glb di model.json.",
+  "properti": [
+    "truk",
+    "truk_sampah",
+    "mobil",
+    "motor",
+    "kantong_sampah",
+    "tong_sampah",
+    "meja",
+    "kursi",
+    "papan",
+    "gelas",
+    "boba",
+    "piring",
+    "makanan",
+    "hp",
+    "buku",
+    "pohon",
+    "kotak",
+    "kardus",
+    "uang",
+    "rak",
+    "rak_minimarket",
+    "label_harga",
+    "kasir"
+  ],
+  "latar": [
+    "jalan",
+    "kota",
+    "taman",
+    "ruangan",
+    "kamar",
+    "kelas"
+  ]
+}

@@ -1,0 +1,80 @@
+<canvas id="layar" aria-label="Kantor Lentera: denah kantor pixel"></canvas>
+
+<div id="hud" aria-live="polite">
+  <span class="hudbox" id="hudJam">--:--</span>
+  <span class="hudbox" id="hudAktif">0 aktif</span>
+  <span class="hudbox" id="hudKoneksi"><i class="titik" id="titik"></i><span id="hudKoneksiTeks">offline</span></span>
+  <button class="hudbox" id="hudSurat" aria-label="Laporan baru">📨 <span id="hudSuratN">0</span></button>
+</div>
+
+<div id="pojokKanan">
+  <button class="pb" id="bSuara" aria-label="Suara">🔇</button>
+  <button class="pb" id="bAtur" aria-label="Pengaturan koneksi">⚙️</button>
+  {{TOMBOL_VERSI}}
+  <a class="pb" id="bDash" href="lentera.html" aria-label="Kembali ke dashboard biasa">↩</a>
+</div>
+
+<div id="pojokKiri">
+  <button class="pb" id="bTugas" aria-label="Tugas baru">📝</button>
+  <button class="pb" id="bPlus" aria-label="Perbesar">＋</button>
+  <button class="pb" id="bMin" aria-label="Perkecil">－</button>
+  <button class="pb" id="bSemua" aria-label="Lihat semua">⤢</button>
+  {{TOMBOL_PUTAR}}
+</div>
+
+<div id="ruangan" role="toolbar" aria-label="Lompat ke ruangan"></div>
+<div id="toasts"></div>
+
+<aside id="panel" class="dlg" role="dialog" aria-modal="false" aria-labelledby="panelNama">
+  <div id="panelKepala">
+    <canvas id="potret" width="32" height="32" aria-hidden="true"></canvas>
+    <div id="panelJudul"><h2 id="panelNama">-</h2><div id="panelSub"></div></div>
+    <button class="pb kecil" id="panelTutup" aria-label="Tutup panel">✕</button>
+  </div>
+  <div id="panelIsi"></div>
+</aside>
+
+<div class="lapis" id="lapisAtur">
+  <div class="modal dlg" role="dialog" aria-labelledby="judulAtur">
+    <h2 id="judulAtur">⚙️ Koneksi kantor</h2>
+    <p>Isi URL Web App (/exec) dan token yang sama dengan dashboard Lentera. Disimpan di browser ini saja.</p>
+    <label for="iUrl">URL Apps Script (/exec)</label>
+    <input id="iUrl" type="url" autocomplete="off" placeholder="https://script.google.com/macros/s/…/exec">
+    <label for="iToken">Token</label>
+    <input id="iToken" type="password" autocomplete="off" placeholder="DASH_TOKEN">
+    {{ATUR_TAMBAHAN}}
+    <div class="aksi" style="margin-top:14px">
+      <button class="pb utama" id="bSimpanAtur">Simpan &amp; sambungkan</button>
+      <button class="pb" id="bDemo">🎮 Mode Demo</button>
+      <button class="pb" id="bTutupAtur">Tutup</button>
+    </div>
+    <p class="meta" id="infoAtur"></p>
+  </div>
+</div>
+
+<div class="lapis" id="lapisTugas">
+  <div class="modal dlg" role="dialog" aria-labelledby="judulTugas">
+    <h2 id="judulTugas">📝 Tugas baru</h2>
+    <p>Tugas dikirim ke Direktur (Raka), lalu dibagi ke divisi yang cocok.</p>
+    <label for="iTugas">Tugasnya apa?</label>
+    <textarea id="iTugas" placeholder="Contoh: Video Shorts 40 detik: kenapa langit sore berwarna oranye?"></textarea>
+    <label for="iPrioritas">Prioritas</label>
+    <select id="iPrioritas"><option>Normal</option><option>Tinggi</option><option>Rendah</option></select>
+    <div class="aksi" style="margin-top:14px">
+      <button class="pb utama" id="bKirimTugas">Kirim ke Direktur</button>
+      <button class="pb" id="bBatalTugas">Batal</button>
+    </div>
+  </div>
+</div>
+
+<div class="lapis" id="lapisTanya">
+  <div class="modal dlg" role="alertdialog" aria-labelledby="teksTanya">
+    <h2>❓ Yakin?</h2>
+    <p id="teksTanya"></p>
+    <div class="aksi" style="margin-top:14px">
+      <button class="pb utama" id="bYa">Ya</button>
+      <button class="pb" id="bTidak">Tidak</button>
+    </div>
+  </div>
+</div>
+

@@ -1,0 +1,43 @@
+{
+  "_cara_pakai": "Taruh file .glb di animasi/public/model/, lalu daftarkan di sini. jenis: karakter | properti. tinggi = tinggi model di dunia (meter, orang ~1.75). aksi = nama aksi storyboard -> nama klip animasi di file .glb. hadap_awal = putaran (derajat) kalau model aslinya tidak menghadap kamera.",
+  "robot": {
+    "file": "model/RobotExpressive.glb",
+    "jenis": "karakter",
+    "tinggi": 1.3,
+    "hadap_awal": 0,
+    "aksi": {
+      "diam": "Idle",
+      "bicara": "Idle",
+      "berpikir": "Idle",
+      "jalan": "Walking",
+      "bawa": "Walking",
+      "lari": "Running",
+      "lompat": "Jump",
+      "melambai": "Wave",
+      "tertawa": "Yes",
+      "kaget": "No",
+      "sedih": "No",
+      "menunjuk": "ThumbsUp",
+      "duduk": "Sitting",
+      "menari": "Dance",
+      "pukul": "Punch",
+      "jatuh": "Death"
+    },
+    "lisensi": "CC0 - Tomás Laulhé (three.js examples)",
+    "keterangan": "robot kartun oranye berkepala besar, lucu"
+  },
+  "rubah": {
+    "file": "model/Fox.glb",
+    "jenis": "karakter",
+    "tinggi": 0.75,
+    "hadap_awal": 0,
+    "aksi": {
+      "diam": "Survey",
+      "bicara": "Survey",
+      "jalan": "Walk",
+      "lari": "Run"
+    },
+    "lisensi": "CC-BY 4.0 - PixelMannen, tomkranis, AsoboStudio & scurest (wajib cantumkan kredit di deskripsi)",
+    "keterangan": "rubah oranye berkaki empat (hewan)"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "karakter": {
+    "A": {
+      "nama": "Aku",
+      "baju": "#ff7a59",
+      "celana": "#3a4a6b",
+      "kulit": "#e8b98a",
+      "rambut": "#1e140d",
+      "baju_jenis": "hoodie"
+    },
+    "B": {
+      "nama": "Warga",
+      "baju": "#4fc3f7",
+      "celana": "#5d4037",
+      "kulit": "#f1c27d",
+      "rambut": "#555555",
+      "topi": "#ffca28",
+      "baju_jenis": "kaos"
+    }
+  },
+  "adegan": [
+    {
+      "kalimat": [
+        0,
+        0
+      ],
+      "durasi_frame": 75,
+      "latar": "jalan",
+      "waktu": "sore",
+      "kamera": "sedang",
+      "gerak_kamera": "zoom_in",
+      "karakter": [
+        {
+          "id": "A",
+          "x": 0,
+          "aksi": "kaget",
+          "tanda": "!"
+        }
+      ],
+      "efek": [
+        "musik"
+      ],
+      "teks_besar": "Denger lagu ini = lari!"
+    },
+    {
+      "kalimat": [
+        1,
+        2
+      ],
+      "durasi_frame": 90,
+      "latar": "jalan",
+      "waktu": "sore",
+      "kamera": "jauh",
+      "gerak_kamera": "geser_kanan",
+      "karakter": [
+        {
+          "id": "A",
+          "x": -2.5,
+          "aksi": "menunjuk",
+          "hadap": "kanan"
+        }
+      ],
+      "properti": [
+        {
+          "jenis": "truk",
+          "x": 9,
+          "ke_x": 2,
+          "z": -2.6,
+          "hadap": "kiri"
+        }
+      ],
+      "efek": [
+        "musik"
+      ]
+    },
+    {
+      "kalimat": [
+        3,
+        3
+      ],
+      "durasi_frame": 75,
+      "latar": "jalan",
+      "waktu": "siang",
+      "kamera": "sedang",
+      "gerak_kamera": "geser_kiri",
+      "karakter": [
+        {
+          "id": "A",
+          "x": 0,
+          "aksi": "berpikir",
+          "hadap": "serong_kanan"
+        }
+      ]
+    },
+    {
+      "kalimat": [
+        4,
+        5
+      ],
+      "durasi_frame": 120,
+      "latar": "jalan",
+      "waktu": "sore",
+      "kamera": "jauh",
+      "gerak_kamera": "diam",
+      "karakter": [
+        {
+          "id": "A",
+          "x": -2.2,
+          "aksi": "bawa",
+          "hadap": "kanan"
+        },
+        {
+          "id": "B",
+          "x": -0.6,
+          "aksi": "bicara",
+          "hadap": "serong_kanan"
+        }
+      ],
+      "properti": [
+        {
+          "jenis": "truk",
+          "x": 2.6,
+          "z": -2.6,
+          "hadap": "kanan"
+        },
+        {
+          "jenis": "kantong_sampah",
+          "x": -1.75,
+          "z": 0.25
+        },
+        {
+          "jenis": "tong_sampah",
+          "x": 0.8,
+          "z": -0.2,
+          "warna": "#1e88e5"
+        }
+      ],
+      "efek": [
+        "musik"
+      ]
+    },
+    {
+      "kalimat": [
+        6,
+        7
+      ],
+      "durasi_frame": 105,
+      "latar": "jalan",
+      "waktu": "malam",
+      "kamera": "sedang",
+      "gerak_kamera": "goyang",
+      "karakter": [
+        {
+          "id": "A",
+          "x": 0.6,
+          "aksi": "lari",
+          "ke_x": -1.5,
+          "ekspresi": "kaget"
+        }
+      ],
+      "properti": [
+        {
+          "jenis": "truk",
+          "x": -2,
+          "ke_x": -12,
+          "z": -2.6,
+          "hadap": "kiri"
+        }
+      ],
+      "teks_besar": "Telat?!"
+    },
+    {
+      "kalimat": [
+        8,
+        9
+      ],
+      "durasi_frame": 105,
+      "latar": "kamar",
+      "waktu": "malam",
+      "kamera": "dekat",
+      "gerak_kamera": "zoom_in",
+      "karakter": [
+        {
+          "id": "A",
+          "x": 0,
+          "aksi": "tertawa",
+          "ekspresi": "senang"
+        }
+      ],
+      "properti": [
+        {
+          "jenis": "kantong_sampah",
+          "x": 1.2,
+          "z": -0.4
+        }
+      ]
+    }
+  ]
+}
