@@ -992,8 +992,13 @@ def render_animasi(sb, folder, naskah):
         # batas per frame dilonggarkan: adegan dengan banyak aset/teks bisa >30 dtk saat laptop sibuk
         subprocess.run(cmd + " --timeout=120000", shell=True, cwd=ANIMASI_DIR, check=True)
     except subprocess.CalledProcessError:
-        print("  … render ulang pelan-pelan (1 frame sekaligus)…")
-        subprocess.run(cmd + " --timeout=300000 --concurrency=1", shell=True, cwd=ANIMASI_DIR, check=True)
+        # biasanya karena terlalu banyak tab WebGL paralel untuk adegan berat → kurangi paralel, jangan langsung 1
+        print("  … render ulang dengan 2 frame paralel…")
+        try:
+            subprocess.run(cmd + " --timeout=300000 --concurrency=2", shell=True, cwd=ANIMASI_DIR, check=True)
+        except subprocess.CalledProcessError:
+            print("  … render ulang pelan-pelan (1 frame sekaligus)…")
+            subprocess.run(cmd + " --timeout=300000 --concurrency=1", shell=True, cwd=ANIMASI_DIR, check=True)
     return out
 
 
