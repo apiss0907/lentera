@@ -1,6 +1,6 @@
 // Service worker Lentera: halaman dashboard selalu ambil versi terbaru dari jaringan,
 // cadangan dari cache bila offline. Panggilan ke Apps Script TIDAK pernah di-cache.
-const CACHE = 'lentera-v1';
+const CACHE = 'lentera-v2';
 const SHELL = ['./', './lentera.html', './manifest.webmanifest', './ikon/ikon-192.png', './ikon/ikon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
