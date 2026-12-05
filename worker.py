@@ -1263,6 +1263,10 @@ def ambil_paket(job):
             teks = re.sub(r",\s*([}\]])", r"\1", teks)          # koma sisa sebelum } atau ]
             try:
                 return json.loads(teks)
+            except Exception:
+                pass
+            try:   # toleran: ambil objek JSON pertama saja (AI kadang menambah "}" atau teks di belakang)
+                return json.JSONDecoder().raw_decode(teks[teks.index("{"):])[0]
             except Exception as e:
                 print(f"  ! Paket upload tidak bisa dibaca: {e}")
                 return None

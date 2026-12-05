@@ -847,7 +847,7 @@ function auditTeks_() {
     if (!ls.some(function (l) { return l.divisi === 'VIDEO' || l.divisi === 'PAKET'; })) return;
     var cari = function (re) { for (var i = 0; i < ls.length; i++) { var m = re.exec(ls[i].output || ''); if (m) return m; } return null; };
     var pk = cari(/=+\s*PAKET UPLOAD\s*=+([\s\S]*?)=+\s*SELESAI PAKET\s*=+/i), paket = {};
-    try { paket = pk ? JSON.parse(pk[1].replace(/```(json)?/g, '').replace(/,\s*([}\]])/g, '$1')) : {}; } catch (e) {}
+    try { paket = pk ? jsonPertama_(pk[1].replace(/```(json)?/g, '').replace(/,\s*([}\]])/g, '$1')) : {}; } catch (e) {}
     var skor = cari(/VONIS (\d+) \((\w+)\)/);
     var hook = cari(/Hook: (.+)/);
     var ev = ls.filter(function (l) { return l.divisi === 'EVALUASI'; })[0];
@@ -2328,6 +2328,18 @@ function parseJSON_(s) {
   var a = s.indexOf('{'), b = s.lastIndexOf('}');
   if (a < 0 || b < a) throw new Error('Direktur tidak membalas JSON');
   return JSON.parse(s.slice(a, b + 1));
+}
+
+function jsonPertama_(s) {
+  // Ambil objek JSON pertama yang utuh (AI kadang menambah '}' atau teks lain di belakangnya)
+  s = String(s); var a = s.indexOf('{'), d = 0, str = false, esc = false;
+  if (a < 0) throw new Error('Tidak ada JSON');
+  for (var i = a; i < s.length; i++) {
+    var c = s[i];
+    if (str) { if (esc) esc = false; else if (c === '\\') esc = true; else if (c === '"') str = false; continue; }
+    if (c === '"') str = true; else if (c === '{') d++; else if (c === '}' && --d === 0) return JSON.parse(s.slice(a, i + 1));
+  }
+  throw new Error('JSON tidak lengkap');
 }
 
 function potong_(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n) + '…' : s; }
